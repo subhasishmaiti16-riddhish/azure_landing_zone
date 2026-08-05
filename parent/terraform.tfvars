@@ -3,10 +3,6 @@ rgs = {
     rg_name  = "rg_new"
     location = "South Africa North"
   }
-  resource_group_new2 = {
-    rg_name  = "rg_new1"
-    location = "South Africa North"
-  }
 }
 
 vnets = {
